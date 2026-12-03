@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>As-Saadah Batch 06: Final Quiz (Data Structures and OOP)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Atkinson+Hyperlegible:wght@400;700&display=swap">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+--bg:#fbf6e9;--card:#fffdf6;--ink:#12261f;--mute:#5d6b63;--line:#e6dcbd;--acc:#0f5a46;--btn:#0f5a46;--btn-ink:#fff;--gold:#c9a227;--code:#f3ecd3;--ok:#17703f;--okbg:#e0f3e8;--bad:#b3261e;--badbg:#fbe7e5}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0c1f19;--card:#12302a;--ink:#f3ecd6;--mute:#b4c2b9;--line:#2c4a41;--acc:#e0bd4a;--btn:#e0bd4a;--btn-ink:#10231c;--code:#0c1f19;--ok:#74e0a0;--okbg:#143a2a;--bad:#ff9a92;--badbg:#3b1c1a}}
+:root[data-theme="dark"]{--bg:#0c1f19;--card:#12302a;--ink:#f3ecd6;--mute:#b4c2b9;--line:#2c4a41;--acc:#e0bd4a;--btn:#e0bd4a;--btn-ink:#10231c;--code:#0c1f19;--ok:#74e0a0;--okbg:#143a2a;--bad:#ff9a92;--badbg:#3b1c1a}
+*,*::before,*::after{box-sizing:inherit}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "Atkinson Hyperlegible","Segoe UI",system-ui,sans-serif}
+main{max-width:700px;margin:0 auto;padding:16px 16px 60px}
+header{background:#0f5a46;color:#fbf6e9;border-bottom:5px solid #e0bd4a;border-radius:12px;padding:16px;margin-bottom:16px;display:flex;gap:14px;align-items:center}
+header svg{width:64px;height:64px;flex:none}
+.ar{font:700 2.1rem/1.1 Amiri,"Times New Roman",serif;margin:0}
+h1{font:700 1.15rem/1.3 Amiri,Georgia,serif;margin:2px 0 0;color:#f3e3a6}
+h2{font:700 1.4rem Amiri,Georgia,serif;color:var(--acc);margin:28px 0 4px;border-bottom:2px solid var(--gold);padding-bottom:2px}
+.meta{color:var(--mute);font-size:.92rem;margin:0 0 10px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:15px;margin:0 0 12px}
+.tag{font:700 .78rem system-ui,sans-serif;color:var(--mute);margin:0 0 4px;text-transform:uppercase;letter-spacing:.04em}
+.q{font-weight:700;margin:0 0 10px}
+pre{background:var(--code);border-radius:6px;padding:10px 12px;margin:0 0 10px;overflow-x:auto;font:.86rem/1.45 ui-monospace,Menlo,Consolas,monospace}
+label.o{display:flex;gap:8px;padding:9px 10px;border:1px solid var(--line);border-radius:8px;margin:6px 0;cursor:pointer;font-size:.95rem}
+label.o:has(input:checked){border-color:var(--acc);background:var(--code)}
+input[type=radio],input[type=checkbox]{accent-color:#0f5a46;margin-top:3px}
+input[type=text],select{width:100%;padding:11px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:1rem inherit}
+.f{margin:0 0 10px}.f>label{display:block;font-weight:700;font-size:.9rem;margin-bottom:4px}
+.tf{display:flex;gap:10px}.tf label.o{flex:1;justify-content:center;margin:0}
+button{font:700 1rem system-ui,sans-serif;background:var(--btn);color:var(--btn-ink);border:0;border-radius:8px;padding:13px 20px;cursor:pointer;width:100%}
+button.sec{background:transparent;color:var(--acc);border:2px solid var(--acc);margin-top:8px}
+button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.score{font:700 2.6rem system-ui,sans-serif;margin:0}
+.bar{height:8px;background:var(--line);border-radius:4px;overflow:hidden;margin:4px 0 12px}.bar i{display:block;height:100%;background:var(--gold)}
+.row{display:flex;justify-content:space-between;font-size:.95rem}
+.r{border-left:4px solid;padding:10px 12px;border-radius:6px;margin:10px 0;font-size:.92rem}.r.no{border-color:var(--bad);background:var(--badbg)}.r.ok{border-color:var(--ok);background:var(--okbg)}
+.hide{display:none}
+</style>
+</head>
+<body>
+<main>
+<header>
+<svg viewBox="0 0 64 64" aria-hidden="true"><rect x="12" y="12" width="40" height="40" fill="none" stroke="#e0bd4a" stroke-width="3"/><rect x="12" y="12" width="40" height="40" fill="none" stroke="#e0bd4a" stroke-width="3" transform="rotate(45 32 32)"/><circle cx="32" cy="32" r="6" fill="#e0bd4a"/></svg>
+<div><p class="ar" lang="ar" dir="rtl">السعادة</p><h1>As-Saadah · Batch 06 · Final Quiz: Data Structures and OOP</h1></div>
+</header>
+<div id="quiz">
+<div class="card"><div class="f" style="margin:0"><label for="nm">Student name</label><input id="nm" type="text" autocomplete="name"></div></div>
+<p class="meta">Total: 20 marks. Section A (10 MCQs) and Section B (10 True or False) are scored. Section C is your assignment checklist and is not scored.</p>
+
+<h2>Section A: Multiple Choice</h2><div id="sa"></div>
+<h2>Section B: True or False</h2><div id="sb"></div>
+
+<h2>Section C: Assignments Checklist</h2>
+<div class="card">
+<div class="f"><label for="pj">1. Project you submitted</label>
+<select id="pj"><option value="">Choose a project</option><option>A. To-Do List</option><option>B. Expense Manager</option></select></div>
+<p class="q" style="margin:14px 0 6px">2. Checklist</p>
+<label class="o"><input type="checkbox" id="all"><b>Select all</b></label>
+<label class="o"><input type="checkbox" class="ck" value="LinkedIn profile">LinkedIn profile done</label>
+<label class="o"><input type="checkbox" class="ck" value="GitHub">GitHub done</label>
+<label class="o"><input type="checkbox" class="ck" value="Portfolio">Portfolio done</label>
+<label class="o"><input type="checkbox" class="ck" value="As-Saadah reviews">Reviews submitted for As-Saadah page</label>
+<p class="q" style="margin:14px 0 6px">5. Recommended by teacher on LinkedIn?</p>
+<div class="tf"><label class="o"><input type="radio" name="rec" value="Yes">Yes</label><label class="o"><input type="radio" name="rec" value="No">No</label></div>
+</div>
+
+<button id="sub" type="button">Submit quiz</button>
+<p id="warn" class="meta hide" role="alert" style="color:var(--bad);margin-top:10px"></p>
+</div>
+<div id="rep" class="hide"></div>
+</main>
+<script>
+var TOP={ds:"Data structures",oop:"OOP concepts",ctor:"Init method and constructors"};
+var M=[
+["ds","","Which of these data types can be changed after it is created?",["tuple","string","list","integer"],2,"Lists are mutable; tuples, strings and integers cannot be changed in place."],
+["ds","d = {\"a\": 1, \"b\": 2}\nd[\"c\"] = 3\nd[\"a\"] = 10\nprint(len(d))","What is the output?",["2","3","4","5"],1,"Adding key c makes 3 keys; changing a only updates its value."],
+["ds","print({1, 2, 3} & {2, 3, 4})","What is the output?",["{1, 2, 3, 4}","{1, 4}","{2, 3, 4}","{2, 3}"],3,"The & operator on sets gives the intersection: the values found in both."],
+["ds","","A stack is LIFO (last in, first out). Which list methods make a list behave like a stack?",["append() and pop()","insert(0, x) and pop()","append() and pop(0)","remove() and clear()"],0,"Adding and removing at the same end (the last item) gives LIFO behavior."],
+["oop","my_dog = Dog(\"Rex\")","In this line, what are Dog and my_dog?",["object; class","method; attribute","class; object (instance)","module; function"],2,"Dog is the class (blueprint) and my_dog is an object created from it."],
+["ctor","","When does the __init__ method run?",["When the program ends","Automatically, when an object is created","Only when you call it manually","When the class is defined"],1,"__init__ is the constructor, and Python calls it automatically when you create an object."],
+["ctor","class Person:\n    def __init__(self, name, age):\n        self.name = name\n        self.age = age\n\np = Person(\"Ali\", 20)\nprint(p.name, p.age)","What is the output?",["name age","20 Ali","Error: missing self","Ali 20"],3,"The constructor stores \"Ali\" in self.name and 20 in self.age."],
+["ctor","class Student(Person):\n    def __init__(self, name, roll):\n        super().__init__(name)\n        self.roll = roll","What does super().__init__(name) do?",["Calls the parent class constructor to set up the inherited attribute","Deletes the parent class","Creates a second object","Makes name private"],0,"super() runs the parent constructor so inherited attributes are set up."],
+["oop","class Account:\n    def __init__(self):\n        self.__balance = 500\n\nacc = Account()\nprint(acc.__balance)","What happens when this code runs?",["It prints 500","It prints None","AttributeError","SyntaxError"],2,"A double underscore makes the attribute private (name mangling), so direct access from outside fails. This is encapsulation."],
+["oop","class Cat:\n    def speak(self): return \"Meow\"\nclass Cow:\n    def speak(self): return \"Moo\"\n\nfor a in [Cat(), Cow()]:\n    print(a.speak())","What is printed, and which concept is shown?",["Meow then Moo; polymorphism","Meow then Moo; encapsulation","Error; classes need a parent","Moo then Meow; inheritance"],0,"The same method name speak() behaves differently for each class, which is polymorphism."]
+];
+var TF=[
+["ds","A tuple can be changed after it is created.",false,"Tuples are immutable."],
+["ds","Every key in a dictionary must be unique.",true,"Assigning to an existing key replaces its value instead of creating a second key."],
+["ds","A set keeps duplicate values.",false,"Sets store only unique values."],
+["ds","In a queue, the first item added is the first item removed (FIFO).",true,"A queue is first in, first out."],
+["ctor","You must call __init__ manually after creating an object.",false,"Python calls the constructor automatically when the object is created."],
+["oop","Polymorphism lets the same method name behave differently in different classes.",true,"For example, speak() can return different sounds for different animal classes."],
+["oop","A child class can use the methods of its parent class without rewriting them.",true,"That is the main benefit of inheritance: reuse."],
+["oop","Method overriding means writing a method with the same name in a child class to change its behavior.",true,"The child version runs instead of the parent version."],
+["oop","Encapsulation means making all data public so any code can change it.",false,"Encapsulation bundles data with methods and controls access to the data."],
+["oop","A class can be used to create only one object.",false,"A class is a blueprint, and you can create as many objects from it as you need."]
+];
+function mk(host,prefix,list,tf){
+  list.forEach(function(x,i){
+    var d=document.createElement("div");d.className="card";
+    var t=document.createElement("p");t.className="tag";t.textContent=TOP[x[0]];d.appendChild(t);
+    var q=document.createElement("p");q.className="q";q.textContent=(i+1)+". "+(tf?x[1]:x[2]);d.appendChild(q);
+    if(!tf&&x[1]){var pre=document.createElement("pre");pre.textContent=x[1];d.insertBefore(pre,q);d.insertBefore(q,pre);d.insertBefore(pre,q.nextSibling);}
+    var w=d;if(tf){w=document.createElement("div");w.className="tf";d.appendChild(w);}
+    (tf?["True","False"]:x[3]).forEach(function(o,j){
+      var l=document.createElement("label");l.className="o";
+      var r=document.createElement("input");r.type="radio";r.name=prefix+i;r.value=j;
+      l.appendChild(r);l.appendChild(document.createTextNode(tf?o:"ABCD".charAt(j)+". "+o));w.appendChild(l);
+    });
+    host.appendChild(d);
+  });
+}
+mk(document.getElementById("sa"),"m",M,false);mk(document.getElementById("sb"),"t",TF,true);
+var all=document.getElementById("all"),cks=document.querySelectorAll(".ck");
+all.onchange=function(){cks.forEach(function(c){c.checked=all.checked;});all.indeterminate=false;};
+cks.forEach(function(c){c.onchange=function(){var n=document.querySelectorAll(".ck:checked").length;all.checked=n===cks.length;all.indeterminate=n>0&&n<cks.length;};});
+function esc(s){return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");}
+function pick(n){var e=document.querySelector('input[name="'+n+'"]:checked');return e?+e.value:-1;}
+var summary="";
+document.getElementById("sub").onclick=function(){
+  var name=document.getElementById("nm").value.trim(),w=document.getElementById("warn"),miss=[];
+  M.forEach(function(x,i){if(pick("m"+i)<0)miss.push("A"+(i+1));});
+  TF.forEach(function(x,i){if(pick("t"+i)<0)miss.push("B"+(i+1));});
+  var pj=document.getElementById("pj").value,rec=document.querySelector('input[name="rec"]:checked');
+  var msg=[];
+  if(!name)msg.push("Enter your name.");
+  if(miss.length)msg.push("Unanswered: "+miss.join(", ")+".");
+  if(!pj)msg.push("Choose your project in Section C.");
+  if(!rec)msg.push("Answer the teacher recommendation question (Yes or No).");
+  if(msg.length){w.classList.remove("hide");w.textContent=msg.join(" ");return;}
+  var by={ds:[0,0],oop:[0,0],ctor:[0,0]},sa=0,sb=0,wrong=[];
+  M.forEach(function(x,i){var v=pick("m"+i);by[x[0]][1]++;if(v===x[4]){sa++;by[x[0]][0]++;}else wrong.push("A"+(i+1)+". "+x[2]+"|"+x[3][v]+"|"+x[3][x[4]]+"|"+x[5]);});
+  TF.forEach(function(x,i){var v=pick("t"+i)===0;by[x[0]][1]++;if(v===x[2]){sb++;by[x[0]][0]++;}else wrong.push("B"+(i+1)+". "+x[1]+"|"+(v?"True":"False")+"|"+(x[2]?"True":"False")+"|"+x[3]);});
+  var tot=sa+sb,pct=Math.round(tot/20*100),grade=pct>=90?"Excellent":pct>=75?"Good":pct>=50?"Needs revision":"Needs retake";
+  var done=[].slice.call(document.querySelectorAll(".ck:checked")).map(function(c){return c.value;});
+  var todo=[].slice.call(cks).filter(function(c){return !c.checked;}).map(function(c){return c.value;});
+  var h='<div class="card"><p class="meta" style="margin:0">'+esc(name)+' · As-Saadah Batch 06</p><p class="score">'+tot+' / 20 ('+pct+'%)</p><p style="margin:4px 0 0"><b>'+grade+'</b> · Section A: '+sa+'/10 · Section B: '+sb+'/10</p></div><div class="card">';
+  for(var k in by){var p=Math.round(by[k][0]/by[k][1]*100);h+='<div class="row"><span>'+TOP[k]+'</span><span>'+by[k][0]+' / '+by[k][1]+'</span></div><div class="bar"><i style="width:'+p+'%"></i></div>';}
+  h+='</div><div class="card"><p class="tag">Assignments checklist</p><p style="margin:0 0 6px"><b>Project:</b> '+esc(pj)+'</p><p style="margin:0 0 6px"><b>Done ('+done.length+'/4):</b> '+(done.length?esc(done.join(", ")):"none yet")+'</p><p style="margin:0 0 6px"><b>Still to do:</b> '+(todo.length?esc(todo.join(", ")):"nothing, all complete")+'</p><p style="margin:0"><b>Recommended by teacher on LinkedIn:</b> '+rec.value+'</p></div>';
+  if(wrong.length){h+='<h2>Review your mistakes</h2>';wrong.forEach(function(m){var a=m.split("|");h+='<div class="r no"><b>'+esc(a[0])+'</b><br>Your answer: '+esc(a[1])+'<br>Correct answer: '+esc(a[2])+'<br>'+esc(a[3])+'</div>';});}
+  else h+='<div class="r ok">Perfect score. Every answer was correct.</div>';
+  h+='<button id="cp" type="button" style="margin-top:12px">Copy my result</button><p id="cm" class="meta" role="status"></p><button class="sec" type="button" onclick="location.reload()">Retake quiz</button>';
+  summary="As-Saadah Batch 06 Final Quiz\nName: "+name+"\nScore: "+tot+"/20 ("+pct+"%), Section A "+sa+"/10, Section B "+sb+"/10\nProject: "+pj+"\nChecklist done ("+done.length+"/4): "+(done.join(", ")||"none")+"\nRecommended by teacher on LinkedIn: "+rec.value;
+  var r=document.getElementById("rep");r.innerHTML=h;r.classList.remove("hide");
+  document.getElementById("quiz").classList.add("hide");window.scrollTo(0,0);
+  document.getElementById("cp").onclick=function(){var m=document.getElementById("cm");
+    function ok(g){m.textContent=g?"Copied. Send it to your instructor on WhatsApp or email.":"Copy failed. Select the text and send it to your instructor.";}
+    try{navigator.clipboard.writeText(summary).then(function(){ok(true);},function(){ok(false);});}catch(e){ok(false);}};
+};
+</script>
+</body>
+</html>
